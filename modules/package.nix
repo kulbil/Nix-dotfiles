@@ -24,5 +24,7 @@
     otpclient
     claude-code
     kdePackages.kcalc
+    obs-studio
+    mullvad-vpn
   ];
 }

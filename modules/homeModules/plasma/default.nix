@@ -23,6 +23,8 @@
       kdeglobals.Favorites.FavoriteApps = "org.kde.dolphin.desktop,librewolf.desktop,com.discordapp.Discord.desktop,org.kde.konsole.desktop";
 
       kdeglobals.PreviewSettings.MaximumRemoteSize = 10737418240; #Remote file preview size 10GiB
+
+      plasmanotifyrc.DoNotDisturb.WhenScreenSharing = false; #Stops DND turning on while gpu-screen-recorder (or anything) captures the screen
     };
 
     shortcuts = {
