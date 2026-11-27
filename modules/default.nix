@@ -11,6 +11,7 @@
     ./locales.nix
     ./nas.nix
     ./network.nix
+    ./mullvad.nix
     ./package.nix
     ./service.nix
     ./setting.nix
