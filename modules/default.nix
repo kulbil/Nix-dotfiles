@@ -18,6 +18,7 @@
     ./service.nix
     ./setting.nix
     ./steam.nix
+    ./syncthing.nix
     ./flatpak.nix
     ./user.nix
   ];

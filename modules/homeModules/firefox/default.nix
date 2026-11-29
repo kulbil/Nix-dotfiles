@@ -27,8 +27,7 @@
       extensions = {
         packages = with firefox-addons.packages.${pkgs.stdenv.hostPlatform.system}; [
           ublock-origin
-          #keepassxc-browser
-          proton-pass
+          keepassxc-browser
         ];
       };
 
@@ -61,7 +60,7 @@
             "customizableui-special-spring1"
             "urlbar-container"
             "customizableui-special-spring2"
-            "78272b6fa58f4a1abaac99321d503a20_proton_me-browser-action"   # Proton Pass
+            "keepassxc-browser_keepassxc_org-browser-action"               # KeePassXC-Browser
             "ublock0_raymondhill_net-browser-action"                       # uBlock Origin
             "downloads-button"
             "unified-extensions-button"
