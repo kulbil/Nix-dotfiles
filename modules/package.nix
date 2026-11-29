@@ -25,5 +25,7 @@
     claude-code
     kdePackages.kcalc
     obs-studio
+    signal-desktop
+    keepassxc
   ];
 }

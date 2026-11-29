@@ -8,6 +8,7 @@
     ./bootloader.nix
     ./java.nix
     ./keyboard.nix
+    ./keyring.nix
     ./locales.nix
     ./nas.nix
     ./network.nix
