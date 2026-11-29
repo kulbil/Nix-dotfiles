@@ -8,6 +8,7 @@
     ./bootloader.nix
     ./java.nix
     ./keyboard.nix
+    ./keepassxc-autostart.nix
     ./keyring.nix
     ./locales.nix
     ./nas.nix
