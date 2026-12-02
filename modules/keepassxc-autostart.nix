@@ -5,7 +5,7 @@
 
 let
   keepassxc = pkgs.keepassxc;
-  database = "$HOME/Passwords.kdbx";
+  database = "$HOME/.syncthing/KeepassDB/Passwords.kdbx";
 
   launcher = pkgs.writeShellScript "keepassxc-autounlock" ''
     db="${database}"

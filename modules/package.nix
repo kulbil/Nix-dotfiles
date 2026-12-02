@@ -24,8 +24,10 @@
     otpclient
     claude-code
     kdePackages.kcalc
+    kdePackages.kolourpaint
     obs-studio
     signal-desktop
     keepassxc
+    ente-auth
   ];
 }
